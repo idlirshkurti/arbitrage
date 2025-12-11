@@ -255,7 +255,3 @@ uv run mypy arbitrage_opt
 For more information about The Odds API, visit:
 - [The Odds API Documentation](https://the-odds-api.com/liveapi/guides/v4/)
 - [Get an API Key](https://the-odds-api.com/)
-
-## License
-
-MIT
